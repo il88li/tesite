@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>موقع مشاركة الأفكار - أسلوب الزجاج</title>
+  <meta name="description" content="موقع بسيط لمشاركة الأفكار بأسلوب الزجاج مع مظهر مستقبلي ونمط تغريدات X-كحل موثوق" />
+  <link rel="icon" href="assets/images/favicon.ico" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a href="#main" class="skip-link">تخطي</a>
+  <header class="site-header" aria-label="التنقل الرئيسي">
+    <div class="container header-inner">
+      <div class="brand" aria-label="الشعار">
+        <img src="assets/images/logo-placeholder.png" alt="شعار" class="logo" />
+        <span class="brand-name">أفكارك عبقرية</span>
+      </div>
+      <nav id="main-nav" class="nav" aria-label="التنقل">
+        <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+        <ul class="nav-list">
+          <li><a href="#about" data-key="nav_about">حول</a></li>
+          <li><a href="#features" data-key="nav_features">المزايا</a></li>
+          <li><a href="#feed" data-key="nav_feed">الأفكار</a></li>
+          <li><a href="#contact" data-key="nav_contact">تواصل</a></li>
+          <li><button id="lang-switch" class="lang-switch" aria-label="Switch language">ع</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="content" role="main">
+    <section class="hero" aria-label="قسم المقدمة">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 data-key="hero_title">شارك أفكارك بطريقة جديدة</h1>
+          <p data-key="hero_sub" class="lead">موقع مشاركة الأفكار بأسلوب زجاجي مستقبلي مع نموذج تغريدات سريع وتفاعل بسيط.</p>
+          <div class="cta-row">
+            <button class="btn primary" data-key="cta_post">ابدأ بنشر فكرة</button>
+            <button class="btn ghost" data-key="cta_explore">استكشاف الأفكار</button>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="assets/images/hero-placeholder.jpg" alt="تمثيل واجهة زجاجية مستقبليّة" />
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section card" aria-label="حول الموقع">
+      <div class="container">
+        <h2 data-key="about_title">حول الموقع</h2>
+        <p data-key="about_text">منصة تفاعلية لمشاركة الأفكار ومناقشتها بشكل سهل وسلس. التصميم يعتمد أسلوب الزجاج Glass مع واجهة مستقبليّة تشبه تطبيقات التعليقات السريعة.</p>
+      </div>
+    </section>
+
+    <section id="features" class="section features" aria-label="المزايا">
+      <div class="container">
+        <h2 data-key="features_title">المزايا الرئيسية</h2>
+        <div class="grid features-grid">
+          <article class="card feature-card" aria-label="ميزة 1">
+            <div class="icon">💡</div>
+            <h3 data-key="feat1_title">مشاركة سريعة</h3>
+            <p data-key="feat1_text">نشر فكرة بسرعة مع واجهة بسيطة وتغريدات خفيفة الشبه بتطبيق X</p>
+          </article>
+          <article class="card feature-card" aria-label="ميزة 2">
+            <div class="icon">🌟</div>
+            <h3 data-key="feat2_title">واجهة زجاجية</h3>
+            <p data-key="feat2_text">تصميم Glass مع تأثيرات ملساء وتباين عالي للقراءة</p>
+          </article>
+          <article class="card feature-card" aria-label="ميزة 3">
+            <div class="icon">🔒</div>
+            <h3 data-key="feat3_title">خصوصية بسيطة</h3>
+            <p data-key="feat3_text">خيارات بسيطة للتحكم بالخصوصية على المنشورات</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="feed" class="section feed" aria-label="الأفكار">
+      <div class="container">
+        <h2 data-key="feed_title">أحدث الأفكار</h2>
+        <div class="feed-list" id="feed-list" aria-live="polite">
+          <!-- Placeholder items -->
+          <article class="card post" aria-label="منشور 1">
+            <div class="post-header">
+              <img src="assets/images/profile-placeholder.png" alt="مستخدم" class="avatar" />
+              <div>
+                <strong data-key="author_name">المستخدم المحترف</strong>
+                <span class="muted" data-key="author_time">قبل 2 ساعة</span>
+              </div>
+            </div>
+            <p data-key="post_text">هذه فكرة رائعة لمشاركتي اليوم في هذا المجتمع الزجاجي المستقبلي.</p>
+            <div class="post-actions">
+              <button class="btn tiny" aria-label="إعجاب">إعجاب</button>
+              <button class="btn tiny" aria-label="إعادة نشر">إعادة</button>
+            </div>
+          </article>
+          <article class="card post" aria-label="منشور 2">
+            <div class="post-header">
+              <img src="assets/images/profile-placeholder.png" alt="مستخدم" class="avatar" />
+              <div>
+                <strong data-key="author_name2">مبدع آخر</strong>
+                <span class="muted" data-key="author_time2">قبل 3 ساعات</span>
+              </div>
+            </div>
+            <p data-key="post_text2">فكرة مشروع بسيط يجمع الأفكار ويركز على التفاعل الإيجابي بين المستخدمين.</p>
+            <div class="post-actions">
+              <button class="btn tiny" aria-label="إعجاب">إعجاب</button>
+              <button class="btn tiny" aria-label="إعادة نشر">إعادة</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-label="تواصل">
+      <div class="container">
+        <h2 data-key="contact_title">تواصل معنا</h2>
+        <form class="contact-form" aria-label="نموذج تواصل">
+          <div class="grid two-col">
+            <input type="text" placeholder="اسمك" aria-label="اسمك" required />
+            <input type="email" placeholder="البريد الإلكتروني" aria-label="البريد الإلكتروني" required />
+          </div>
+          <textarea placeholder="رأيك أو اقتراحك" aria-label="الرسالة" rows="4"></textarea>
+          <button class="btn primary" type="submit" aria-label="إرسال">إرسال</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" aria-label="التذييل">
+    <div class="container footer-inner">
+      <p>© 2026 فكرة الزجاج. جميع الحقوق محفوظة.</p>
+      <nav aria-label="روابط مساعدة">
+        <a href="#" data-key="footer_help">المساعدة</a>
+        <a href="#" data-key="footer_privacy">الخصوصية</a>
+        <a href="#" data-key="footer_terms">الشروط</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/lang.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
